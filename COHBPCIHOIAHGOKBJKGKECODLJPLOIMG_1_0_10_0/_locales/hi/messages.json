@@ -1,0 +1,47 @@
+{
+    "plugin_name": {
+        "message": "DeepSeek चैट एक्सपोर्टर"
+    },
+    "plugin_desc": {
+        "message": "DeepSeek Chat Exporter का उपयोग करके DeepSeek चैट वार्तालापों को स्मार्ट तरीके से निर्यात करें, जिसमें PDF, HTML, Markdown, TXT और Word जैसे विभिन्न प्रारूपों का समर्थन किया जाता है।"
+    },
+    "plugin_hint": {
+        "message": "DeepSeek की आधिकारिक वेबसाइट खोलें, ऊपर दाईं ओर एक निर्यात बटन दिखाई देगा। उस पर क्लिक करके बातचीत की सामग्री निर्यात करें।"
+    },
+    "plugin_format": {
+        "message": "कई प्रारूपों का समर्थन करता है, जैसे PDF, HTML, Markdown, TXT और Word।"
+    },
+    "plugin_suport_btn": {
+        "message": "हमारा समर्थन करें"
+    },
+    "export_user": {
+        "message": "उपयोगकर्ता"
+    },
+    "export_pdf_error": {
+        "message": "PDF निर्यात विफल हुआ, कृपया पुनः प्रयास करें"
+    },
+    "export_btn": {
+        "message": "बातचीत निर्यात करें"
+    },
+    "export_progress": {
+        "message": "निर्यात किया जा रहा है"
+    },
+    "export_to_pdf": {
+        "message": "PDF के रूप में निर्यात करें"
+    },
+    "export_to_html": {
+        "message": "HTML के रूप में निर्यात करें"
+    },
+    "export_to_markdown": {
+        "message": "Markdown के रूप में निर्यात करें"
+    },
+    "export_to_json": {
+        "message": "JSON के रूप में निर्यात करें"
+    },
+    "export_to_txt": {
+        "message": "साधारण पाठ के रूप में निर्यात करें"
+    },
+    "export_to_word": {
+        "message": "Word के रूप में निर्यात करें"
+    }
+}

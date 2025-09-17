@@ -1,0 +1,47 @@
+{
+    "plugin_name": {
+        "message": "DeepSeek 채팅 내보내기 도구"
+    },
+    "plugin_desc": {
+        "message": "DeepSeek Chat Exporter를 사용하여 DeepSeek 채팅 대화를 스마트하게 내보내세요. PDF, HTML, Markdown, TXT, Word 등 다양한 형식을 지원합니다."
+    },    
+    "plugin_hint": {
+        "message": "DeepSeek 공식 웹사이트를 열면 오른쪽 상단에 내보내기 버튼이 표시됩니다. 클릭하여 채팅 내용을 내보낼 수 있습니다."
+    },
+    "plugin_format": {
+        "message": "PDF, HTML, Markdown, TXT, Word 등 다양한 형식을 지원합니다."
+    },
+    "plugin_suport_btn": {
+        "message": "후원하기"
+    },
+    "export_user": {
+        "message": "사용자"
+    },
+    "export_pdf_error": {
+        "message": "PDF 내보내기에 실패했습니다. 다시 시도해주세요."
+    },
+    "export_btn": {
+        "message": "채팅 내보내기"
+    },
+    "export_progress": {
+        "message": "내보내는 중"
+    },
+    "export_to_pdf": {
+        "message": "PDF로 내보내기"
+    },
+    "export_to_html": {
+        "message": "HTML로 내보내기"
+    },
+    "export_to_markdown": {
+        "message": "Markdown으로 내보내기"
+    },
+    "export_to_json": {
+        "message": "JSON으로 내보내기"
+    },
+    "export_to_txt": {
+        "message": "텍스트로 내보내기"
+    },
+    "export_to_word": {
+        "message": "Word로 내보내기"
+    }
+}

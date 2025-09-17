@@ -1,0 +1,47 @@
+{
+    "plugin_name": {
+        "message": "Exportador de Chat DeepSeek"
+    },
+    "plugin_desc": {
+        "message": "Use o DeepSeek Chat Exporter para exportar inteligentemente as conversas de chat do DeepSeek, com suporte para vários formatos como PDF, HTML, Markdown, TXT e Word."
+    },    
+    "plugin_hint": {
+        "message": "Abra o site oficial da DeepSeek; um botão de exportação aparecerá no canto superior direito. Clique para exportar o conteúdo da conversa."
+    },
+    "plugin_format": {
+        "message": "Suporta vários formatos, incluindo PDF, HTML, Markdown, TXT e Word."
+    },
+    "plugin_suport_btn": {
+        "message": "Apoie-nos"
+    },
+    "export_user": {
+        "message": "Usuário"
+    },
+    "export_pdf_error": {
+        "message": "Falha na exportação do PDF, tente novamente"
+    },
+    "export_btn": {
+        "message": "Exportar conversa"
+    },
+    "export_progress": {
+        "message": "Exportando"
+    },
+    "export_to_pdf": {
+        "message": "Exportar como PDF"
+    },
+    "export_to_html": {
+        "message": "Exportar como HTML"
+    },
+    "export_to_markdown": {
+        "message": "Exportar como Markdown"
+    },
+    "export_to_json": {
+        "message": "Exportar como JSON"
+    },
+    "export_to_txt": {
+        "message": "Exportar como texto simples"
+    },
+    "export_to_word": {
+        "message": "Exportar como Word"
+    }
+}

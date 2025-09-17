@@ -1,0 +1,47 @@
+{
+    "plugin_name": {
+        "message": "DeepSeek Chat Exporter"
+    },
+    "plugin_desc": {
+        "message": "使用DeepSeek Chat Exporter智能导出DeepSeek聊天对话，支持PDF、HTML、Markdown、TXT和Word等多种格式"
+    },
+    "plugin_hint": {
+        "message": "打开 DeepSeek 官网，右上角会显示导出按钮，点击按钮即可导出会话内容。"
+    },
+    "plugin_format": {
+        "message": "支持多种格式，包括 PDF、HTML、Markdown、TXT 和 Word。"
+    },
+    "plugin_suport_btn": {
+        "message": "赞助我们"
+    },
+    "export_user": {
+        "message": "用户"
+    },
+    "export_pdf_error": {
+        "message": "PDF导出失败，请重试"
+    },
+    "export_btn": {
+        "message": "导出对话"
+    },
+    "export_progress": {
+        "message": "正在导出"
+    },
+    "export_to_pdf": {
+        "message": "导出为 PDF"
+    },
+    "export_to_html": {
+        "message": "导出为 HTML"
+    },
+    "export_to_markdown": {
+        "message": "导出为 Markdown"
+    },
+    "export_to_json": {
+        "message": "导出为 JSON"
+    },
+    "export_to_txt": {
+        "message": "导出为纯文本"
+    },
+    "export_to_word": {
+        "message": "导出为 Word"
+    }
+}

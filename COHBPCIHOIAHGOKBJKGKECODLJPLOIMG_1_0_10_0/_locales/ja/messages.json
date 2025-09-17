@@ -1,0 +1,47 @@
+{
+    "plugin_name": {
+        "message": "DeepSeek チャットエクスポーター"
+    },
+    "plugin_desc": {
+        "message": "DeepSeek Chat Exporterを使用して、DeepSeekのチャット会話を賢くエクスポートできます。PDF、HTML、Markdown、TXT、Wordなど、さまざまな形式に対応しています。"
+    },
+    "plugin_hint": {
+        "message": "DeepSeekの公式サイトを開くと、右上にエクスポートボタンが表示されます。クリックするとチャット内容をエクスポートできます。"
+    },
+    "plugin_format": {
+        "message": "PDF、HTML、Markdown、TXT、Word など、さまざまな形式に対応しています。"
+    },
+    "plugin_suport_btn": {
+        "message": "サポートする"
+    },
+    "export_user": {
+        "message": "ユーザー"
+    },
+    "export_pdf_error": {
+        "message": "PDFのエクスポートに失敗しました。もう一度お試しください。"
+    },
+    "export_btn": {
+        "message": "チャットをエクスポート"
+    },
+    "export_progress": {
+        "message": "エクスポート中"
+    },
+    "export_to_pdf": {
+        "message": "PDFとしてエクスポート"
+    },
+    "export_to_html": {
+        "message": "HTMLとしてエクスポート"
+    },
+    "export_to_markdown": {
+        "message": "Markdownとしてエクスポート"
+    },
+    "export_to_json": {
+        "message": "JSONとしてエクスポート"
+    },
+    "export_to_txt": {
+        "message": "テキストとしてエクスポート"
+    },
+    "export_to_word": {
+        "message": "Wordとしてエクスポート"
+    }
+}
